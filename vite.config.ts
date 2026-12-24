@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Relative base so the built site works from the GitHub Pages project subpath.
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
