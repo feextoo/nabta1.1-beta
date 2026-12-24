@@ -1,3 +1,13 @@
+import heroFarmImage from '../assets/images/hero_smart_agriculture_1798120964862.jpg';
+import hydroponicsImage from '../assets/images/sector_sustainable_hydroponics_1798120964993.jpg';
+import cattleImage from '../assets/images/sector_livestock_cattle_1798120965263.jpg';
+import poultryImage from '../assets/images/sector_poultry_farm_1798120965601.jpg';
+import aquacultureImage from '../assets/images/sector_aquaculture_pond_1798120967693.jpg';
+import soilImage from '../assets/images/sector_regenerative_soil_1798120968347.jpg';
+import droneImage from '../assets/images/agritech_drone_sensors_1798121643266.jpg';
+import inspectionImage from '../assets/images/plant_protection_inspection_1798121643729.jpg';
+import complexImage from '../assets/images/feasibility_greenhouse_complex_1798121641969.jpg';
+
 export type MainSection =
   | 'home'
   | 'agritech'
@@ -67,15 +77,15 @@ export interface ConsultationRequest {
 }
 
 export const MEDIA_ASSETS = {
-  heroFarm: '/src/assets/images/hero_smart_agriculture_1798120964862.jpg',
-  hydroponics: '/src/assets/images/sector_sustainable_hydroponics_1798120964993.jpg',
-  cattle: '/src/assets/images/sector_livestock_cattle_1798120965263.jpg',
-  poultry: '/src/assets/images/sector_poultry_farm_1798120965601.jpg',
-  aquaculture: '/src/assets/images/sector_aquaculture_pond_1798120967693.jpg',
-  soil: '/src/assets/images/sector_regenerative_soil_1798120968347.jpg',
-  drone: '/src/assets/images/agritech_drone_sensors_1798121643266.jpg',
-  inspection: '/src/assets/images/plant_protection_inspection_1798121643729.jpg',
-  complex: '/src/assets/images/feasibility_greenhouse_complex_1798121641969.jpg',
+  heroFarm: heroFarmImage,
+  hydroponics: hydroponicsImage,
+  cattle: cattleImage,
+  poultry: poultryImage,
+  aquaculture: aquacultureImage,
+  soil: soilImage,
+  drone: droneImage,
+  inspection: inspectionImage,
+  complex: complexImage,
 };
 
 export const AGRITECH_SUBS: { id: AgriTechSub; label: string }[] = [
