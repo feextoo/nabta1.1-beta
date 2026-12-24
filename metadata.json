@@ -1,0 +1,6 @@
+{
+  "name": "نبتة",
+  "description": "منصة معرفية متخصصة في الزراعة الحديثة والمستدامة والإنتاج الحيواني والداجني والسمكي مع حاسبات ميدانية ومراجع فنية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
